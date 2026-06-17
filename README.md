@@ -1,103 +1,90 @@
-# Flare-analysis-Dashboard
-This project analyzes environmental compliance challenges related to routine gas flaring by integrating multi-source datasets covering oil production, flaring intensity, greenhouse gas emissions, air quality, and public health indicators across multiple countries from 2012 to 2024.
 # 🌍 Environmental Compliance & Gas Flaring Analysis (2012–2024)
 
 ## 📌 Project Overview
+This project is a data analytics case study focused on environmental compliance related to routine gas flaring activities. It integrates multi-source datasets covering oil production, gas flaring, greenhouse gas emissions, air quality, and public health indicators across multiple countries from 2012 to 2024.
 
-This project is a data analytics case study focused on environmental compliance issues related to routine gas flaring. It integrates multi-source datasets covering oil production, gas flaring activities, greenhouse gas emissions, air quality, and public health indicators across multiple countries from 2012 to 2024.
-
-The goal is to analyze environmental impact patterns and identify relationships between energy production practices and environmental performance.
-
----
-
-## 🎯 Business Objective
-
-To build an interactive data-driven framework that helps:
-
-* Evaluate gas flaring efficiency across countries
-* Analyze the relationship between flaring intensity and emissions (CO₂ & CH₄)
-* Assess environmental exposure and air quality trends
-* Explore potential impacts on public health indicators
+The objective is to analyze environmental impact patterns and uncover relationships between energy production practices and environmental performance indicators.
 
 ---
 
-## 📊 Datasets & Data Sources
+## 🎯 Business Objectives
+This project aims to build an interactive, data-driven framework to:
 
-This project integrates multiple global datasets:
+- Evaluate gas flaring efficiency across countries  
+- Analyze the relationship between flaring intensity and greenhouse gas emissions (CO₂ & CH₄)  
+- Assess air quality trends and environmental exposure  
+- Explore potential correlations with public health indicators  
 
-* OPEC – Oil production & energy data
-* WHO – Health and environmental indicators
-* EDGAR (JRC) – Greenhouse gas emissions data
-* Global Air Quality datasets – PM2.5 / PM10 measurements
+---
+
+## 📊 Data Sources
+The analysis integrates global datasets from:
+
+- OPEC – Oil production & energy statistics  
+- WHO – Health and environmental indicators  
+- EDGAR (JRC) – Greenhouse gas emissions  
+- Global Air Quality datasets – PM2.5 / PM10 levels  
 
 ---
 
 ## 🧹 Data Preparation
-
-* Collected and combined multiple datasets from different sources
-* Cleaned and standardized data using Excel
-* Handled missing values and inconsistent formats
-* Structured data for Power BI modeling
+- Collected and merged datasets from multiple sources  
+- Cleaned and standardized data using Excel  
+- Handled missing values and inconsistencies  
+- Structured data for relational modeling in Power BI  
 
 ---
 
 ## 🧠 Methodology
-
-* Built a relational data model in Power BI
-* Connected production, flaring, emissions, and air quality indicators
-* Designed interactive dashboards for analysis
-* Performed time-series and cross-country comparisons (2012–2024)
-* Identified correlations between environmental factors
+- Built a relational data model in Power BI  
+- Connected production, flaring, emissions, and air quality datasets  
+- Designed interactive dashboards for multi-dimensional analysis  
+- Performed time-series and cross-country comparisons (2012–2024)  
+- Identified correlations between environmental indicators  
 
 ---
 
-## 📊 Dashboards Included
-
-* Country Benchmark Dashboard (Flaring Efficiency Comparison)
-* Emissions Trend Dashboard (CO₂ & CH₄ over time)
-* Air Quality Dashboard (PM2.5 / PM10 analysis)
-* Production vs Flaring Analysis Dashboard
-* Environmental & Health Impact Overview
-* Time Series Analysis Dashboard (2012–2024 trends)
+## 📊 Dashboards Developed
+- Country Benchmark Dashboard (Flaring Efficiency Comparison)  
+- Emissions Trend Dashboard (CO₂ & CH₄ Analysis)  
+- Air Quality Dashboard (PM2.5 / PM10 Trends)  
+- Production vs Flaring Analysis Dashboard  
+- Environmental & Health Impact Overview  
+- Time-Series Analysis Dashboard (2012–2024)  
 
 ---
 
 ## 🔎 Key Insights
-
-* Gas flaring efficiency varies significantly between countries due to differences in regulation and technology
-* Air pollution levels are influenced by multiple external sources beyond flaring activities
-* Methane emissions from incomplete combustion represent a major hidden environmental risk
-* Countries with stronger environmental policies show better flaring efficiency and lower emissions
+- Significant variation in gas flaring efficiency across countries due to regulatory and technological differences  
+- Air pollution levels are influenced by multiple contributing factors beyond flaring activities  
+- Methane emissions from incomplete combustion represent a critical hidden environmental risk  
+- Countries with stronger environmental policies demonstrate better flaring efficiency and lower emissions  
 
 ---
 
-## 📈 Results & Impact
+## 📈 Impact
+This project delivers an interactive Power BI solution that enables:
 
-This project delivers a comprehensive Power BI solution that enables:
-
-* Benchmarking environmental performance across countries
-* Tracking emissions and air quality trends over time
-* Supporting data-driven environmental and energy policy decisions
-* Identifying key areas for sustainability improvement
+- Benchmarking environmental performance across countries  
+- Tracking emissions and air quality trends over time  
+- Supporting evidence-based environmental policy decisions  
+- Identifying key areas for sustainability improvements  
 
 ---
 
 ## 🛠 Tools & Technologies
-
-* Excel (Data Cleaning & Preparation)
-* Power BI (Data Modeling & Visualization)
+- Excel (Data Cleaning & Preparation)  
+- Power BI (Data Modeling & Visualization)  
 
 ---
 
-## 📌 Future Improvements
-
-* Incorporating machine learning for predictive analysis
-* Adding real-time environmental data integration
-* Expanding dataset to include more countries and years
-* Enhancing interactivity with advanced Power BI features
+## 🚀 Future Improvements
+- Integrating machine learning for predictive emissions analysis  
+- Adding real-time environmental data streams  
+- Expanding dataset coverage (more countries & years)  
+- Enhancing dashboards with advanced Power BI features  
 
 ---
 
 ## 👩‍💻 Author
-
-Chemical Engineering graduate transitioning into Data Analytics with a strong focus on environmental and industrial data analysis.
+Chemical Engineering graduate transitioning into Data Analytics with a focus on environmental and industrial sustainability analytics.
